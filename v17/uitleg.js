@@ -1,0 +1,26 @@
+// Techniek per kernoefening: hoe je beweegt en waar je op let.
+const UITLEG = {
+ "Schouders: voorkant": ["Span je buik en billen aan, holle rug voorkomen.", "Bij drukken: onderarmen recht onder het gewicht.", "Bij front raise: tot schouderhoogte, niet zwaaien."],
+ "Schouders: achterkant": ["Lichte gewichten, beweeg vanuit je schouders.", "Ellebogen licht gebogen en naar buiten.", "Kort vasthouden achterin, rustig terug."],
+ "Rug: lat-isolatie": ["Armen bijna gestrekt houden.", "Trek met je ellebogen richting je heupen.", "Voel de rek bovenin, niet met je onderrug werken."],
+  'Borst: horizontale druk (zwaar)': ['Schouderbladen naar achteren en omlaag, voeten stevig op de grond.', 'Laat gecontroleerd zakken tot bij je borst, ellebogen schuin (niet recht opzij).', 'Met een stang: gebruik veiligheidspennen of een spotter.'],
+  'Borst: schuine druk': ['Zet de bank op ongeveer 30 graden.', 'Druk omhoog boven je bovenborst en laat rustig zakken.', 'Houd je onderrug licht tegen de bank.'],
+  'Borst: fly': ['Ellebogen licht gebogen en zo houden.', 'Open tot je een rek in je borst voelt, niet verder.', 'Breng je handen samen alsof je iemand omhelst.'],
+  'Rug: horizontale trek (roeien)': ['Trek je ellebogen naar je heupen en knijp je schouderbladen samen.', 'Rug recht, niet zwaaien.', 'Laat het gewicht rustig terug tot je armen gestrekt zijn.'],
+  'Rug: verticale trek': ['Borst vooruit, trek je ellebogen omlaag naar je zij.', 'Trek voor je langs, nooit achter je nek.', 'Strek onderaan of bovenaan je armen weer volledig.'],
+  'Schouders: zijwaartse heffing': ['Til tot schouderhoogte met licht gebogen ellebogen.', 'Gebruik licht gewicht; zwaaien betekent te zwaar.', 'Laat langzaam zakken.'],
+  'Triceps: extensie': ['Houd je bovenarmen stil; alleen je ellebogen bewegen.', 'Strek volledig en laat rustig terugkomen.', 'Voelt je elleboog niet prettig? Kies een andere variant.'],
+  'Biceps: curl': ['Ellebogen naast je lichaam en daar houden.', 'Geen zwaai uit je rug.', 'Laat helemaal zakken voor de volledige beweging.'],
+  'Quadriceps: squat-patroon (zwaar)': ['Voeten op schouderbreedte, hele voet op de grond.', 'Zak zo diep als je netjes kunt; knieën volgen de richting van je tenen.', 'Span je buik aan en zet in een rek de veiligheidspennen goed.'],
+  'Quadriceps: unilateraal / leg press': ['Duw met je hele voet.', 'Zet je knieën bovenaan niet hard op slot.', 'Bij één been: begin met je zwakste kant.'],
+  'Quadriceps: kniestrekking': ['Draaipunt van het apparaat ter hoogte van je knie.', 'Strek rustig en laat langzaam zakken.', 'Niet schoppen.'],
+  'Hamstrings: heup-hinge': ['Duw je heupen naar achteren met licht gebogen knieën.', 'Rug recht, gewicht dicht langs je benen.', 'Stop als je rug wil bollen.'],
+  'Hamstrings: kniebuiging': ['Heupen tegen het kussen houden.', 'Buig zo ver mogelijk en laat langzaam terug.', 'Rustig tempo, geen ruk.'],
+  'Billen: heupextensie': ['Duw door je hielen en knijp bovenaan je billen samen.', 'Kin licht ingetrokken, onderrug niet overstrekken.', 'Even vasthouden bovenaan.'],
+  'Kuiten: kuitheffing': ['Onderaan helemaal rekken, bovenaan zo hoog mogelijk.', 'Een tel pauze onderaan.', 'Niet veren.'],
+  'Buik: rompflexie': ['Rol je ribben richting je bekken.', 'Trek niet aan je nek.', 'Adem uit terwijl je aanspant.'],
+  'Buik: heupflexie (beenheffen)': ['Kantel je bekken omhoog; alleen de benen tillen is niet genoeg.', 'Niet zwaaien.', 'Te zwaar? Trek je knieën op in plaats van gestrekte benen.'],
+  'Buik: anti-extensie': ['Span buik en billen aan; je onderrug mag niet doorzakken.', 'Blijf rustig doorademen.', 'Stop de set zodra je houding verslapt.'],
+  'Buik: rotatie / anti-rotatie': ['Heupen en ribben stil ten opzichte van elkaar.', 'Beweeg gecontroleerd, geen zwaai.', 'Doe beide kanten.'],
+}
+if (typeof module !== 'undefined') module.exports = UITLEG

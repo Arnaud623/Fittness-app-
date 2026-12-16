@@ -1,0 +1,60 @@
+:root { color-scheme: light dark; font-family: -apple-system, system-ui, sans-serif; --groen: #16a34a; --lijn: color-mix(in srgb, CanvasText 20%, transparent); }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; line-height: 1.45; }
+main { max-width: 520px; margin: 0 auto; padding: 24px 16px 160px; }
+h1 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 1.15rem; margin: 24px 0 8px; }
+h3 { font-size: 1rem; margin: 0 0 4px; }
+.zacht { opacity: .7; font-size: .875rem; margin: 4px 0; }
+textarea { font: inherit; width: 100%; border: 1px solid var(--lijn); border-radius: 10px; padding: 8px 12px; }
+summary { cursor: pointer; padding: 10px 0; }
+.stippen { font-size: 1.4rem; letter-spacing: 4px; color: var(--groen); }
+a { color: var(--groen); }
+button, input, select { font: inherit; font-size: 1rem; min-height: 44px; border: 1px solid var(--lijn); border-radius: 10px; background: Canvas; color: CanvasText; padding: 8px 12px; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--groen); outline-offset: 1px; }
+select, input { width: 100%; }
+input[type=checkbox] { width: auto; min-height: 0; margin-right: 8px; }
+label { display: block; margin: 8px 0; }
+.breed { display: block; width: 100%; margin-top: 12px; }
+.hoofd { background: var(--groen); border-color: var(--groen); color: white; font-weight: 600; }
+.gevaar { color: #dc2626; }
+.keuze { display: block; width: 100%; text-align: left; margin-top: 12px; padding: 16px; border-width: 2px; border-radius: 16px; }
+.keuze strong { display: block; font-size: 1.2rem; }
+.kaart { border: 1px solid var(--lijn); border-radius: 14px; padding: 12px; margin-top: 12px; }
+.melding { border: 2px solid #d97706; border-radius: 12px; padding: 12px; margin: 12px 0; }
+.advies { color: var(--groen); font-weight: 600; font-size: .9rem; margin: 4px 0; }
+.rij { display: flex; align-items: flex-end; gap: 8px; margin-top: 16px; }
+.rij label { flex: 1; min-width: 0; margin: 0; font-weight: 600; }
+.rij label select { font-weight: 400; margin-top: 4px; }
+.rij button { flex: none; width: 44px; padding: 0; }
+.greep { touch-action: none; cursor: grab; }
+.sets { display: grid; grid-template-columns: 2rem 1fr 1fr 44px; gap: 6px; align-items: center; margin-top: 8px; }
+.sets button { padding: 0; }
+.sets input { text-align: center; padding: 8px 4px; min-width: 0; }
+.kal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+.kal button { padding: 2px; min-height: 54px; min-width: 0; font-size: .85rem; overflow: hidden; }
+.kal button small { display: block; font-size: .65rem; white-space: nowrap; color: var(--groen); font-weight: 700; }
+.kal button.vandaag { border: 2px solid var(--groen); }
+.kal button[aria-pressed=true] { background: color-mix(in srgb, var(--groen) 25%, Canvas); }
+.weekdagen { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.weekdagen button { padding: 0; min-width: 0; }
+.weekdagen button[aria-pressed=true] { background: var(--groen); color: white; }
+main:has(> .balk) { padding-top: 0; }
+.balk { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; background: Canvas; padding: max(8px, env(safe-area-inset-top)) 0 8px; }
+.balk button { width: 44px; padding: 0; font-size: 1.3rem; }
+.titel { display: flex; align-items: center; gap: 4px; }
+.titel span { flex: 1; min-width: 0; }
+h3 select { font-weight: 700; }
+.titel button { flex: none; width: 44px; padding: 0; }
+button:disabled { opacity: .3; cursor: default; }
+.kop { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+td, th { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--lijn); vertical-align: top; }
+svg { width: 100%; height: auto; color: var(--groen); overflow: visible; }
+svg text { fill: currentColor; font-size: 11px; }
+nav { position: fixed; bottom: 0; left: 0; right: 0; display: flex; background: Canvas; border-top: 1px solid var(--lijn); padding-bottom: env(safe-area-inset-bottom); }
+nav button { flex: 1; border: 0; border-radius: 0; font-size: .8rem; }
+nav button[aria-current=page] { color: var(--groen); font-weight: 700; }
+#timer { position: fixed; left: 16px; right: 16px; bottom: calc(56px + env(safe-area-inset-bottom)); max-width: 488px; margin: auto; display: flex; justify-content: space-between; align-items: center; background: var(--groen); color: white; border-radius: 12px; padding: 6px 12px; font-weight: 700; }
